@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chuyện Của Mưa - Quán Cà Phê 24/7 Nha Trang</title>
+    <meta name="description" content="Chuyện Của Mưa - Quán cà phê mở cửa 24/7 tại Nha Trang. Không gian ấm áp, yên bình giữa lòng thành phố, nơi mỗi giọt mưa kể một câu chuyện.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Rain background container for the whole site (subtle effect) -->
+    <div id="rain-container" class="rain-overlay"></div>
+
+    <!-- Header / Navigation -->
+    <header class="main-header" id="main-header">
+        <div class="header-container">
+            <a href="#" class="logo" id="logo-link">
+                <i class="fa-solid fa-cloud-showers-heavy rain-logo-icon"></i>
+                <div class="logo-text">
+                    <span class="logo-title">Chuyện Của Mưa</span>
+                    <span class="logo-subtitle">Quán Cà Phê 24/7</span>
+                </div>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#hero" class="nav-link active" id="nav-hero">Trang Chủ</a></li>
+                    <li><a href="#about" class="nav-link" id="nav-about">Câu Chuyện</a></li>
+                    <li><a href="#menu" class="nav-link" id="nav-menu-link">Thực Đơn</a></li>
+                    <li><a href="#reservation" class="nav-link" id="nav-reservation">Đặt Bàn</a></li>
+                    <li><a href="#gallery" class="nav-link" id="nav-gallery">Không Gian</a></li>
+                    <li><a href="#contact" class="nav-link" id="nav-contact">Liên Hệ</a></li>
+                </ul>
+            </nav>
+
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+                <i class="fa-solid fa-bars open-icon"></i>
+                <i class="fa-solid fa-xmark close-icon"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-bg-overlay"></div>
+            <div class="hero-container">
+                <div class="hero-content">
+                    <span class="hero-badge animate-fade-in"><i class="fa-regular fa-clock"></i> Mở cửa 24/7 suốt ngày đêm</span>
+                    <h1 class="hero-title animate-slide-up">Mỗi giọt mưa, <br><span class="accent-text">một câu chuyện.</span></h1>
+                    <p class="hero-subtitle animate-slide-up-delay">Tìm về sự bình yên bên tách cà phê ấm nóng giữa lòng Nha Trang, nơi những cơn mưa làm dịu đi sự ồn ã của phố thị.</p>
+                    <div class="hero-actions animate-fade-in-delay">
+                        <a href="#menu" class="btn btn-primary" id="hero-menu-btn"><i class="fa-solid fa-mug-hot"></i> Khám Phá Thực Đơn</a>
+                        <a href="#reservation" class="btn btn-secondary" id="hero-reserve-btn"><i class="fa-regular fa-calendar-check"></i> Đặt Bàn Ngay</a>
+                    </div>
+                </div>
+                
+                <div class="hero-scroll-indicator">
+                    <a href="#about" aria-label="Cuộn xuống" id="scroll-down-btn">
+                        <span>Cuộn Xuống</span>
+                        <i class="fa-solid fa-chevron-down scroll-arrow"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About / Story Section -->
+        <section id="about" class="about-section py-100">
+            <div class="container">
+                <div class="grid grid-2">
+                    <div class="about-content">
+                        <div class="section-header">
+                            <span class="section-tag">Về Chúng Tôi</span>
+                            <h2 class="section-title">Nơi dừng chân của <br>những tâm hồn yêu mưa</h2>
+                        </div>
+                        <p class="about-text">
+                            <strong>Chuyện Của Mưa</strong> không chỉ đơn thuần là một quán cà phê, mà là một khoảng lặng bình yên được tạo ra dành riêng cho bạn. Tọa lạc tại địa chỉ <span class="highlight-text">19 Nguyễn Đình Chiểu, Nha Trang</span>, quán mang đến một không gian ấm cúng, riêng tư với tiếng mưa rơi nhẹ nhàng bên ô cửa kính.
+                        </p>
+                        <p class="about-text">
+                            Với phương châm phục vụ <strong>24/7</strong>, chúng tôi luôn mở rộng cánh cửa đón chào bạn bất kỳ lúc nào - dù là một sớm mai mát lành, một buổi chiều mưa giăng lối, hay một đêm muộn tĩnh lặng cần một góc để suy tư, học tập hoặc làm việc.
+                        </p>
+                        
+                        <div class="about-features">
+                            <div class="feature-item">
+                                <div class="feature-icon"><i class="fa-solid fa-moon"></i></div>
+                                <div class="feature-text">
+                                    <h3>Hoạt Động 24/7</h3>
+                                    <p>Không bao giờ đóng cửa, sẵn sàng chào đón bạn mọi thời điểm.</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon"><i class="fa-solid fa-wifi"></i></div>
+                                <div class="feature-text">
+                                    <h3>Wi-Fi Tốc Độ Cao</h3>
+                                    <p>Không gian yên tĩnh lý tưởng để học tập và làm việc thâu đêm.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-image-wrapper">
+                        <div class="glass-card-image">
+                            <img src="images/cafe_interior.png" alt="Không gian quán cà phê ấm cúng Chuyện Của Mưa" class="img-fluid rounded-lg">
+                            <div class="image-badge">
+                                <span class="badge-number">24/7</span>
+                                <span class="badge-label">Nha Trang, VN</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Menu Section -->
+        <section id="menu" class="menu-section py-100 bg-dark-accent">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag">Thực Đơn</span>
+                    <h2 class="section-title">Hương Vị Ấm Áp Ngày Mưa</h2>
+                    <p class="section-subtitle">Được pha chế tỉ mỉ từ những hạt cà phê chất lượng nhất và nguyên liệu tươi ngon mỗi ngày.</p>
+                </div>
+
+                <!-- Menu Original Toggle Button -->
+                <div class="original-menu-prompt text-center mb-40">
+                    <button class="btn btn-outline" id="view-original-menu-btn">
+                        <i class="fa-regular fa-image"></i> Xem Bảng Menu Gốc Của Quán
+                    </button>
+                </div>
+
+                <!-- Category Filter Tabs -->
+                <div class="menu-tabs" id="menu-tabs">
+                    <button class="tab-btn active" data-category="all" id="tab-all">Tất Cả</button>
+                    <button class="tab-btn" data-category="caphe" id="tab-caphe"><i class="fa-solid fa-mug-hot"></i> Cà Phê</button>
+                    <button class="tab-btn" data-category="kemtrung" id="tab-kemtrung"><i class="fa-solid fa-egg"></i> Kem Trướng</button>
+                    <button class="tab-btn" data-category="trasua" id="tab-trasua"><i class="fa-solid fa-glass-water"></i> Trà Sữa</button>
+                    <button class="tab-btn" data-category="traquatraicay" id="tab-traquatraicay"><i class="fa-solid fa-lemon"></i> Trà Trái Cây</button>
+                    <button class="tab-btn" data-category="sinhtonuocep" id="tab-sinhtonuocep"><i class="fa-solid fa-blender"></i> Sinh Tố & Ép</button>
+                    <button class="tab-btn" data-category="khac" id="tab-khac">Sữa Chua / Khác</button>
+                </div>
+
+                <!-- Menu Cards Grid -->
+                <div class="menu-grid" id="menu-grid">
+                    <!-- Cards will be dynamically inserted here by JS, or fallback static cards for SEO -->
+                    <!-- Category: Cà Phê -->
+                    <div class="menu-item" data-category="caphe">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3 class="menu-item-name">Cà phê muối</h3>
+                                <span class="menu-item-price">29.000đ</span>
+                            </div>
+                            <p class="menu-item-desc">Sự kết hợp hoàn hảo giữa vị đắng của cà phê phin, vị béo thơm của kem muối đặc trưng ngày mưa.</p>
+                            <span class="menu-item-tag">Món Nổi Bật</span>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-category="caphe">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3 class="menu-item-name">Bạc xỉu</h3>
+                                <span class="menu-item-price">29.000đ</span>
+                            </div>
+                            <p class="menu-item-desc">Nhiều sữa ít cà phê, béo ngậy ngọt ngào, món ruột của những ngày mưa lãng mạn.</p>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-category="caphe">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3 class="menu-item-name">Cà phê sữa</h3>
+                                <span class="menu-item-price">25.000đ</span>
+                            </div>
+                            <p class="menu-item-desc">Cà phê phin truyền thống hòa quyện cùng sữa đặc béo ngậy, đậm đà khó quên.</p>
+                        </div>
+                    </div>
+                    <!-- Kem Trứng -->
+                    <div class="menu-item" data-category="kemtrung">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3 class="menu-item-name">Trà sữa kem trứng nướng</h3>
+                                <span class="menu-item-price">29.000đ</span>
+                            </div>
+                            <p class="menu-item-desc">Trà sữa thơm lừng kết hợp lớp kem trứng vàng óng nướng thơm lừng béo ngậy.</p>
+                            <span class="menu-item-tag">Được Yêu Thích</span>
+                        </div>
+                    </div>
+                    <!-- Fruit Tea -->
+                    <div class="menu-item" data-category="traquatraicay">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3 class="menu-item-name">Trà đào cam sả</h3>
+                                <span class="menu-item-price">29.000đ</span>
+                            </div>
+                            <p class="menu-item-desc">Hương sả nồng nàn, nước cam chua ngọt thanh mát và miếng đào giòn ngọt thơm ngon.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Table Reservation Section -->
+        <section id="reservation" class="reservation-section py-100">
+            <div class="container">
+                <div class="grid grid-2 align-items-center">
+                    <div class="reservation-form-container">
+                        <div class="section-header">
+                            <span class="section-tag">Đặt Bàn Trực Tuyến</span>
+                            <h2 class="section-title">Giữ Chỗ Trước Cơn Mưa</h2>
+                            <p class="section-subtitle">Đặt chỗ trước để chọn được góc bàn cạnh cửa sổ ngắm mưa lý tưởng nhất.</p>
+                        </div>
+
+                        <form id="booking-form" class="booking-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="booking-name"><i class="fa-regular fa-user"></i> Họ và Tên</label>
+                                    <input type="text" id="booking-name" required placeholder="Nhập tên của bạn...">
+                                </div>
+                                <div class="form-group">
+                                    <label for="booking-phone"><i class="fa-solid fa-phone"></i> Số Điện Thoại</label>
+                                    <input type="tel" id="booking-phone" required placeholder="Nhập số điện thoại...">
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="booking-date"><i class="fa-regular fa-calendar"></i> Ngày Đặt</label>
+                                    <input type="date" id="booking-date" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="booking-time"><i class="fa-regular fa-clock"></i> Giờ Đặt</label>
+                                    <input type="time" id="booking-time" required>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="booking-guests"><i class="fa-solid fa-users"></i> Số Lượng Khách</label>
+                                    <select id="booking-guests" required>
+                                        <option value="1">1 Người (Góc cá nhân)</option>
+                                        <option value="2" selected>2 Người (Cặp đôi/Bạn bè)</option>
+                                        <option value="3-4">3 - 4 Người</option>
+                                        <option value="5+">Trên 5 Người (Họp nhóm)</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="booking-area"><i class="fa-solid fa-chair"></i> Khu Vực Mong Muốn</label>
+                                    <select id="booking-area">
+                                        <option value="window">Cạnh Cửa Sổ (Ngắm mưa)</option>
+                                        <option value="bookshelf">Góc Đọc Sách (Yên tĩnh)</option>
+                                        <option value="center">Không Gian Trung Tâm (Ấm áp)</option>
+                                        <option value="any">Khu Vực Bất Kỳ</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="booking-notes"><i class="fa-regular fa-comment"></i> Yêu Cầu Đặc Biệt</label>
+                                <textarea id="booking-notes" placeholder="VD: Muốn có ổ cắm điện, bàn gần kệ sách..." rows="3"></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block" id="submit-booking-btn">
+                                <i class="fa-solid fa-paper-plane"></i> Gửi Yêu Cầu Đặt Bàn
+                            </button>
+                        </form>
+                    </div>
+
+                    <div class="reservation-info-card">
+                        <div class="info-card-header">
+                            <i class="fa-solid fa-circle-info card-info-icon"></i>
+                            <h3>Chính Sách Đặt Bàn</h3>
+                        </div>
+                        <ul class="info-list">
+                            <li><i class="fa-solid fa-circle-check"></i> <strong>Xác nhận nhanh chóng:</strong> Đặt bàn trực tuyến sẽ được ghi nhận ngay lập tức.</li>
+                            <li><i class="fa-solid fa-circle-check"></i> <strong>Giữ chỗ tối đa:</strong> Bàn của bạn sẽ được giữ tối đa trong vòng 30 phút kể từ giờ hẹn.</li>
+                            <li><i class="fa-solid fa-circle-check"></i> <strong>Hoàn toàn miễn phí:</strong> Đặt bàn miễn phí, không yêu cầu cọc trước.</li>
+                            <li><i class="fa-solid fa-circle-check"></i> <strong>Phục vụ 24/7:</strong> Bất kể ngày hay đêm, chúng tôi luôn có bàn sẵn sàng cho bạn.</li>
+                        </ul>
+                        <div class="info-card-contact">
+                            <span>Hoặc liên hệ Hotline trực tiếp:</span>
+                            <a href="tel:0777808458" class="hotline-link" id="info-hotline-link"><i class="fa-solid fa-phone-volume"></i> 0777.808.458</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Space Gallery Section -->
+        <section id="gallery" class="gallery-section py-100 bg-dark-accent">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-tag">Không Gian Quán</span>
+                    <h2 class="section-title">Góc Nhỏ Yên Bình</h2>
+                    <p class="section-subtitle">Khám phá không gian ấm cúng ngập tràn hương cà phê và tiếng mưa rơi tại Chuyện Của Mưa.</p>
+                </div>
+
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="images/hero_bg.png" alt="Khung cửa sổ đẫm mưa" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <h4>Góc Cửa Sổ</h4>
+                            <p>Nơi ngắm nhìn cơn mưa rơi xuống phố Nha Trang</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/cafe_interior.png" alt="Không gian bên trong quán" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <h4>Góc Sách Ấm Cúng</h4>
+                            <p>Không gian học tập, làm việc yên tĩnh 24/7</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/coffee_latte.png" alt="Ly cà phê latte nóng ấm" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <h4>Cà Phê Nghệ Thuật</h4>
+                            <p>Ly Latte nóng hổi cho ngày mưa se lạnh</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/tea_fruit.png" alt="Ly trà trái cây mát lạnh" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <h4>Trà Trái Cây Thanh Mát</h4>
+                            <p>Hương vị sảng khoái đánh thức ngày mới</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Location Section -->
+        <section id="contact" class="contact-section py-100">
+            <div class="container">
+                <div class="grid grid-2">
+                    <div class="contact-info">
+                        <div class="section-header">
+                            <span class="section-tag">Liên Hệ</span>
+                            <h2 class="section-title">Tìm Chuyện Của Mưa</h2>
+                            <p class="section-subtitle">Ghé thăm quán hoặc liên hệ với chúng tôi nếu bạn có bất kỳ thắc mắc nào.</p>
+                        </div>
+
+                        <div class="contact-details">
+                            <div class="contact-detail-item">
+                                <div class="detail-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div class="detail-text">
+                                    <h3>Địa Chỉ</h3>
+                                    <p>19 Đ. Nguyễn Đình Chiểu, Bắc Nha Trang, Khánh Hòa 57109, Việt Nam.</p>
+                                </div>
+                            </div>
+                            <div class="contact-detail-item">
+                                <div class="detail-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div class="detail-text">
+                                    <h3>Số Điện Thoại</h3>
+                                    <p><a href="tel:0777808458" id="contact-phone-link">0777.808.458</a></p>
+                                </div>
+                            </div>
+                            <div class="contact-detail-item">
+                                <div class="detail-icon"><i class="fa-solid fa-clock"></i></div>
+                                <div class="detail-text">
+                                    <h3>Giờ Mở Cửa</h3>
+                                    <p>Hoạt động 24/7 (Cả tuần, ngày lễ và ngày mưa)</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="social-links">
+                            <a href="#" class="social-link-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#" class="social-link-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" class="social-link-btn" aria-label="Tiktok"><i class="fa-brands fa-tiktok"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="contact-map-container">
+                        <!-- Modern Mock Map styled to look premium and match design -->
+                        <div class="mock-map">
+                            <div class="map-card-overlay">
+                                <h4>Chuyện Của Mưa</h4>
+                                <p><i class="fa-solid fa-location-dot"></i> 19 Nguyễn Đình Chiểu, Nha Trang</p>
+                                <a href="https://maps.google.com/?q=19+Nguyen+Dinh+Chieu+Nha+Trang" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm btn-map" id="google-maps-btn">
+                                    <i class="fa-solid fa-map-location-dot"></i> Chỉ Đường
+                                </a>
+                            </div>
+                            <!-- Styled SVG representing a map grid and a glowing pointer -->
+                            <svg class="map-svg" viewBox="0 0 400 300" width="100%" height="100%">
+                                <defs>
+                                    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+                                        <stop offset="0%" stop-color="rgba(245, 158, 11, 0.4)"></stop>
+                                        <stop offset="100%" stop-color="rgba(245, 158, 11, 0)"></stop>
+                                    </radialGradient>
+                                </defs>
+                                <!-- Map Background Grid -->
+                                <rect width="100%" height="100%" fill="#111827"></rect>
+                                <path d="M 0 50 L 400 50 M 0 150 L 400 150 M 0 250 L 400 250 M 100 0 L 100 300 M 200 0 L 200 300 M 300 0 L 300 300" stroke="#1f2937" stroke-width="1.5" fill="none"></path>
+                                <!-- Rivers/Coastline Mock -->
+                                <path d="M 380 0 Q 350 100 390 200 T 360 300" stroke="#2563eb" stroke-width="10" fill="none" opacity="0.3"></path>
+                                <!-- Landmark Roads -->
+                                <path d="M -50 120 Q 200 130 450 140" stroke="#374151" stroke-width="6" fill="none"></path>
+                                <path d="M 230 -50 L 230 350" stroke="#374151" stroke-width="6" fill="none"></path>
+                                <!-- Glowing Location Marker -->
+                                <circle cx="230" cy="125" r="30" fill="url(#glow)"></circle>
+                                <circle cx="230" cy="125" r="8" fill="#f59e0b"></circle>
+                                <circle cx="230" cy="125" r="3" fill="#ffffff"></circle>
+                                <path d="M 230 117 L 230 95" stroke="#f59e0b" stroke-width="2" stroke-dasharray="2 2"></path>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-bottom text-center">
+                <p>&copy; 2026 Chuyện Của Mưa - Quán Cà Phê 24/7. Bản quyền thuộc về quán.</p>
+                <p class="footer-design-by">Thiết kế tinh tế & hiện đại cho những ngày mưa Nha Trang.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals / Popups -->
+
+    <!-- Lightbox for Original Menu Image -->
+    <div class="modal-overlay" id="menu-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-container">
+            <button class="modal-close" id="menu-modal-close" aria-label="Close modal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-content">
+                <h3 id="modal-title" class="sr-only">Hình Ảnh Thực Đơn Gốc</h3>
+                <div class="zoom-container">
+                    <img src="images/doc_image.jpg" alt="Menu gốc của quán Chuyện Của Mưa" class="modal-img-zoomable" id="modal-menu-img">
+                </div>
+                <div class="modal-tip"><i class="fa-solid fa-magnifying-glass-plus"></i> Cuộn hoặc click để phóng to hình ảnh thực đơn gốc</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Booking Confirmation Modal / Ticket -->
+    <div class="modal-overlay" id="ticket-modal" role="dialog" aria-modal="true" aria-labelledby="ticket-title">
+        <div class="modal-container ticket-container-wrapper">
+            <button class="modal-close" id="ticket-modal-close" aria-label="Close ticket"><i class="fa-solid fa-xmark"></i></button>
+            <div class="ticket-card">
+                <div class="ticket-header">
+                    <i class="fa-solid fa-cloud-showers-heavy ticket-logo"></i>
+                    <h3 id="ticket-title">Phiếu Đặt Bàn</h3>
+                    <p class="ticket-cafe-name">Chuyện Của Mưa Cafe</p>
+                </div>
+                <div class="ticket-body">
+                    <div class="ticket-row">
+                        <span class="ticket-label">Khách Hàng:</span>
+                        <span class="ticket-value" id="ticket-customer-name">Nguyễn Văn A</span>
+                    </div>
+                    <div class="ticket-row">
+                        <span class="ticket-label">Số Điện Thoại:</span>
+                        <span class="ticket-value" id="ticket-customer-phone">090xxxxxxx</span>
+                    </div>
+                    <div class="ticket-row">
+                        <span class="ticket-label">Thời Gian:</span>
+                        <span class="ticket-value" id="ticket-datetime">19:30 - 08/06/2026</span>
+                    </div>
+                    <div class="ticket-row">
+                        <span class="ticket-label">Số Khách:</span>
+                        <span class="ticket-value" id="ticket-guests-count">2 Người</span>
+                    </div>
+                    <div class="ticket-row">
+                        <span class="ticket-label">Khu Vực:</span>
+                        <span class="ticket-value" id="ticket-seating-area">Cạnh Cửa Sổ (Ngắm mưa)</span>
+                    </div>
+                    <div class="ticket-row code-row">
+                        <span class="ticket-label">Mã Đặt Chỗ:</span>
+                        <span class="ticket-value code-value" id="ticket-code">CCM-9823</span>
+                    </div>
+                    <div class="ticket-message">
+                        <i class="fa-solid fa-sparkles"></i>
+                        <p>Cảm ơn bạn đã chọn Chuyện Của Mưa! Chúng tôi sẽ giữ chỗ cho bạn trong vòng 30 phút.</p>
+                    </div>
+                </div>
+                <div class="ticket-footer">
+                    <div class="ticket-cut-line"></div>
+                    <div class="barcode">
+                        <span>||| | ||| || |||| | |||| ||</span>
+                    </div>
+                    <p class="ticket-address">19 Nguyễn Đình Chiểu, Nha Trang - 0777.808.458</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom JS -->
+    <script src="app.js"></script>
+</body>
+</html>
